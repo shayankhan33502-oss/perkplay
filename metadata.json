@@ -1,0 +1,6 @@
+{
+  "name": "PerkPlay",
+  "description": "Mobile-responsive rewards and casual gaming web app for earning coins, completing daily challenges, and redeeming rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
